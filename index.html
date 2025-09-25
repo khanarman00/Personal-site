@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Website</title>
+  <link rel="stylesheet" href="style.css"/>
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;700&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Hero Section (Home) -->
+  <div class="hero" id="home">
+    <nav>
+      <h2 class="logo">Portfo<span>lio</span></h2>
+      <button class="menu-icon" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-links">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#service">Services</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <a href="#" class="btn">Subscribe</a>
+      </div>
+    </nav>
+
+    <div class="content">
+      <h4>Hello, my name is</h4>
+      <h1>Arman <span>Khan</span></h1>
+      <h3>I am a Web Developer.</h3>
+      <div class="newsklatter">
+        <form>
+          <input type="email" name="email" id="mail" placeholder="Enter Your Email" />
+          <input type="submit" name="submit" value="Let's Start" />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ✅ About Section -->
+  <section class="about" id="about">
+    <div class="main">
+      <img src="img.jfif" alt="Arman Khan Profile Image" />
+      <div class="about-text">
+        <h2>About Me</h2>
+        <h5>Developer <span>& Designer</span></h5>
+        <p>I am a frontend developer passionate about creating beautiful, responsive, and user-friendly websites. Using HTML and CSS, I bring designs to life and focus on delivering seamless user experiences.</p>
+        <button type="button">Let's Talk</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ Services Section -->
+  <div class="service" id="service">
+  <div class="title">
+    <h2>Our Services</h2>
+  </div>
+
+  <div class="box">
+    <!-- Card 1: Frontend -->
+    <div class="card">
+      <i class="fa-solid fa-code"></i>
+      <h5>Frontend Development</h5>
+      <div class="pra">
+        <p>I create responsive and interactive user interfaces using HTML, CSS, JavaScript, and frameworks like React.</p>
+        <p style="text-align: center;">
+          <a class="button" href="#">Read More</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 2: Backend -->
+    <div class="card">
+      <i class="fa-solid fa-database"></i>
+      <h5>Backend Development</h5>
+      <div class="pra">
+        <p>I build secure and scalable server-side applications using Node.js, Express, and databases like MongoDB.</p>
+        <p style="text-align: center;">
+          <a class="button" href="#">Read More</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3: Full Stack -->
+    <div class="card">
+      <i class="fa-solid fa-layer-group"></i>
+      <h5>Full Stack Development</h5>
+      <div class="pra">
+        <p>I handle both frontend and backend, delivering complete web solutions from UI to database integration.</p>
+        <p style="text-align: center;">
+          <a class="button" href="#">Read More</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- ✅ Skills Section -->
+  <div class="contact-me" id="skills">
+    <p>Let Me Get You A Beautiful Website</p>
+    <a class="button-two" href="#">Hire Me</a>
+  </div>
+
+  <!-- ✅ Contact Section (Footer) -->
+  <footer id="contact">
+    <p>Arman Khan</p>
+    <p>For more HTML, CSS, and coding tutorial - please click on the link below to subscribe to my channel</p>
+    <div class="social">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+    <p class="end">CopyRight By Arman Khan</p>
+  </footer>
+
+  <!-- ✅ JS for Toggle Menu -->
+  <script>
+    const menuIcon = document.querySelector('.menu-icon');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuIcon.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
